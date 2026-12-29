@@ -12,6 +12,7 @@ Portafolio de estudios de caso sobre amenazas reales, orientado al análisis té
 | [OSINT-001 · Anatomía de un correo de falsa sextorsión](cases/001-email-sextortion/README.md) | Estudio de una amenaza por email recibida en Chile en diciembre de 2026. | SMTP, SPF, DKIM, DMARC, DNS, RDAP/BGP, blockchain, correlación OSINT |
 | [OSINT-002 · Una falsa notificación de Spotify con un correo oculto dentro](cases/002-spotify-payment-phishing/README.md) | Suplantación de Spotify, URL acortada y boletín oculto en HTML. | SMTP, DKIM, DNS, extracción MIME/HTML, redirecciones |
 | [OSINT-003 · Alerta falsa de wallet y redirecciones de marketing](cases/003-wallet-suspension-phishing/README.md) | Falso bloqueo de wallet, doble firma y dominio de destino recién registrado. | DKIM, ARIN RDAP, BGP, DNS, análisis estático de URL anidada |
+| [OSINT-004 · Suplantación de DocuSign y contenido alojado en Arweave](cases/004-docusign-arweave-phishing/README.md) | Solicitud de firma sospechosa, autenticación válida al recibir y recurso HTML identificado mediante metadatos. | SMTP, WHOIS/ASN, DNS, DKIM, extracción de URL, GraphQL de Arweave |
 
 ## Enfoque
 
